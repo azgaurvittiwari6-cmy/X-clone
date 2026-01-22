@@ -1,0 +1,150 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X / Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Material Symbols for Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body>
+    <div class="layout">
+        <!-- Left Sidebar -->
+        <header class="sidebar">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="x-logo"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
+            </div>
+            <nav>
+                <a href="#" class="nav-item active">
+                    <span class="material-symbols-outlined">home</span>
+                    <span class="label">Home</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">search</span>
+                    <span class="label">Explore</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="label">Notifications</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="material-symbols-outlined">person</span>
+                    <span class="label">Profile</span>
+                </a> 
+                <button class="tweet-btn-sidebar">Post</button>
+            </nav>
+            <div class="profile-section">
+                <div class="avatar-small"></div>
+                <div class="profile-info">
+                    <div class="name">User</div>
+                    <div class="handle">@userHandle</div>
+                </div>
+                <span class="material-symbols-outlined more-icon">more_horiz</span>
+            </div>
+        </header>
+
+        <!-- Main Feed -->
+        <main class="feed">
+            <div class="feed-header">
+                <h2>Home</h2>
+                <div class="feed-tabs">
+                    <div class="tab active">For you</div>
+                    <div class="tab">Following</div>
+                </div>
+            </div>
+
+            <div class="tweet-box">
+                <div class="avatar"></div>
+                <div class="input-area">
+                    <textarea id="tweetInput" maxlength="280" placeholder="What is happening?!"></textarea>
+                    <div class="tweet-actions-bar">
+                        <div class="media-icons">
+                            <span class="material-symbols-outlined">image</span>
+                            <span class="material-symbols-outlined">gif_box</span>
+                            <span class="material-symbols-outlined">poll</span>
+                            <span class="material-symbols-outlined">sentiment_satisfied</span>
+                            <span class="material-symbols-outlined">pending_actions</span>
+                        </div>
+                        <div class="submit-area">
+                            <div id="ring-container">
+                                <!-- Simple circle using borders or SVG later, for now text is standard fallback -->
+                                <span id="charCount" class="char-count"></span>
+                            </div>
+                            <button id="postTweet" disabled>Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tweets">
+                <!-- Tweets will effectively be injected here -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="rightbar">
+            <div class="search-bar">
+                <span class="material-symbols-outlined">search</span>
+                <input type="text" placeholder="Search">
+            </div>
+
+            <div class="widget trending">
+                <h3>What's happening</h3>
+                
+                <div class="trend-item">
+                    <div class="trend-meta">Trending in Tech</div>
+                    <div class="trend-name">#ArtificialIntelligence</div>
+                    <div class="trend-posts">54.2K posts</div>
+                    <span class="material-symbols-outlined more-icon">more_horiz</span>
+                </div>
+
+                <div class="trend-item">
+                    <div class="trend-meta">Trending in Design</div>
+                    <div class="trend-name">#UIUX</div>
+                    <div class="trend-posts">22.1K posts</div>
+                    <span class="material-symbols-outlined more-icon">more_horiz</span>
+                </div>
+
+                 <div class="trend-item">
+                    <div class="trend-meta">News</div>
+                    <div class="trend-name">Google DeepMind</div>
+                    <div class="trend-posts">10.5K posts</div>
+                    <span class="material-symbols-outlined more-icon">more_horiz</span>
+                </div>
+            </div>
+
+            <div class="widget who-to-follow">
+                <h3>Who to follow</h3>
+                <div class="follow-item">
+                    <div class="avatar-small"></div>
+                    <div class="follow-info">
+                        <div class="name">SpaceX</div>
+                        <div class="handle">@SpaceX</div>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="follow-item">
+                    <div class="avatar-small"></div>
+                    <div class="follow-info">
+                        <div class="name">NASA</div>
+                        <div class="handle">@NASA</div>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
